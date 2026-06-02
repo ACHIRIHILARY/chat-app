@@ -5,17 +5,17 @@ const userSchema = new mongoose.Schema({
     type: String,
     required: true,
   },
-  email:{
+  email: {
     type: String,
     required: true,
     unique: true,
   },
-  password:{
+  password: {
     type: String,
     required: true,
-    minlingth: 6,
+    minlength: 6,
   },
-  profilePicture:{
+  profilePicture: {
     type: String,
     default: "",
   },
